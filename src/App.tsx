@@ -1,4 +1,6 @@
 import React from "react";
+import { Button, Container, Row, Col } from "react-bootstrap";
+import computer from "./computer.svg";
 import "./App.css";
 
 function App(): React.JSX.Element {
@@ -9,9 +11,45 @@ function App(): React.JSX.Element {
             </header>
             <p>
                 Edit <code>src/App.tsx</code> and save. This page will
-                automatically reload. Ryan Shorey
-                Hello World
+                automatically reload. Ryan Shorey Hello World
             </p>
+
+            <h1>My React Application</h1>
+
+            <img src={computer} alt="A computer monitor" />
+
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>TypeScript</li>
+            </ul>
+
+            <Button onClick={() => console.log("Hello World!")}>
+                Log Hello World
+            </Button>
+
+            <Container>
+                <Row>
+                    <Col>
+                        <div
+                            style={{
+                                width: "100px",
+                                height: "50px",
+                                backgroundColor: "red",
+                            }}
+                        />
+                    </Col>
+                    <Col>
+                        <div
+                            style={{
+                                width: "100px",
+                                height: "50px",
+                                backgroundColor: "red",
+                            }}
+                        />
+                    </Col>
+                </Row>
+            </Container>
         </div>
     );
 }
